@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="ASCII"?>
+<organization:Organization xmlns:organization="http://documentation.bonitasoft.com/organization-xml-schema/1.1">
+  <customUserInfoDefinitions/>
+  <users>
+    <user userName="Mayte">
+      <firstName>Mayte</firstName>
+      <personalData/>
+      <professionalData/>
+      <password encrypted="false">bpm</password>
+      <customUserInfoValues/>
+    </user>
+    <user userName="Javier">
+      <firstName>Javier</firstName>
+      <personalData/>
+      <professionalData/>
+      <password encrypted="false">bpm</password>
+      <customUserInfoValues/>
+    </user>
+    <user userName="Fernando">
+      <firstName>Fernando</firstName>
+      <lastName>Doa</lastName>
+      <personalData/>
+      <professionalData/>
+      <password encrypted="false">bpm</password>
+      <customUserInfoValues/>
+    </user>
+    <user userName="Fermin">
+      <firstName>Ferm&#xed;n</firstName>
+      <manager></manager>
+      <personalData/>
+      <professionalData/>
+      <password encrypted="false">bpm</password>
+      <customUserInfoValues/>
+    </user>
+    <user userName="Lola">
+      <firstName>Lola</firstName>
+      <personalData/>
+      <professionalData/>
+      <password encrypted="false">bpm</password>
+      <customUserInfoValues/>
+    </user>
+    <user userName="Carlos">
+      <personalData/>
+      <professionalData/>
+      <password encrypted="false">bpm</password>
+      <customUserInfoValues/>
+    </user>
+    <user userName="Maria">
+      <firstName>Maria</firstName>
+      <manager></manager>
+      <personalData/>
+      <professionalData/>
+      <password encrypted="false">bpm</password>
+      <customUserInfoValues/>
+    </user>
+    <user userName="Elena">
+      <firstName>Elena</firstName>
+      <personalData/>
+      <professionalData/>
+      <password encrypted="false">bpm</password>
+      <customUserInfoValues/>
+    </user>
+    <user userName="Antonio">
+      <firstName>Antonio</firstName>
+      <personalData/>
+      <professionalData/>
+      <password encrypted="false">bpm</password>
+      <customUserInfoValues/>
+    </user>
+  </users>
+  <roles>
+    <role name="Instructor">
+      <displayName>Instructor</displayName>
+    </role>
+    <role name="Alumno">
+      <displayName>Alumno</displayName>
+    </role>
+    <role name="Direcci&#xf3;n">
+      <displayName>Direcci&#xf3;n</displayName>
+    </role>
+    <role name="Tesorer&#xed;a">
+      <displayName>Tesorer&#xed;a</displayName>
+    </role>
+  </roles>
+  <groups>
+    <group name="Grupo1">
+      <displayName>Gesti&#xf3;n</displayName>
+    </group>
+    <group name="Grupo2">
+      <displayName>Instructores</displayName>
+    </group>
+    <group name="Grupo3">
+      <displayName>Alumnos</displayName>
+    </group>
+  </groups>
+  <memberships>
+    <membership>
+      <userName>Antonio</userName>
+      <roleName>Alumno</roleName>
+      <groupName>Grupo1</groupName>
+    </membership>
+    <membership>
+      <userName>Mayte</userName>
+      <roleName>Direcci&#xf3;n</roleName>
+      <groupName>Grupo1</groupName>
+    </membership>
+    <membership>
+      <userName>Javier</userName>
+      <roleName>Tesorer&#xed;a</roleName>
+      <groupName>Grupo1</groupName>
+    </membership>
+    <membership>
+      <userName>Fermin</userName>
+      <roleName>Instructor</roleName>
+      <groupName>Grupo1</groupName>
+    </membership>
+    <membership>
+      <userName>Fernando</userName>
+      <roleName>Instructor</roleName>
+      <groupName>Grupo1</groupName>
+    </membership>
+    <membership>
+      <userName>Lola</userName>
+      <roleName>Instructor</roleName>
+      <groupName>Grupo1</groupName>
+    </membership>
+    <membership>
+      <userName>Carlos</userName>
+      <roleName>Alumno</roleName>
+      <groupName>Grupo1</groupName>
+    </membership>
+    <membership>
+      <userName>Elena</userName>
+      <roleName>Alumno</roleName>
+      <groupName>Grupo1</groupName>
+    </membership>
+    <membership>
+      <userName>Maria</userName>
+      <roleName>Alumno</roleName>
+      <groupName>Grupo1</groupName>
+    </membership>
+  </memberships>
+</organization:Organization>
